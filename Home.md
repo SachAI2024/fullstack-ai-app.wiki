@@ -2,7 +2,7 @@ Welcome to the fullstack-ai-app wiki!
 
 # Full Stack Application Development Tasks
 
-- [x] Create project directory and README
+- [x] Create project directory and [readme](https://github.com/SachAI2024/fullstack-ai-app/blob/main/README.md)
 - [x] Set up frontend React application with dependencies
 - [x] Set up backend GraphQL server with dependencies
 - [x] Install OpenAI and HuggingFace dependencies

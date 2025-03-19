@@ -17,8 +17,6 @@ Welcome to the fullstack-ai-app wiki!
 
 # Let's build your first AI fullstack App.
 
-[for Tutorials ](https://github.com/SachAI2024/fullstack-ai-app/blob/main/tutorial/01-project-overview.md)
-
 Here is the plan [Steps](./todo.md)
 
 ## Follow these steps in tutorial 

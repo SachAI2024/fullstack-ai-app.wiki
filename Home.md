@@ -15,8 +15,6 @@ Welcome to the fullstack-ai-app wiki!
 - [x] Test the complete application
 - [x] Finalize and document the application
 
-# Let's build your first AI fullstack App.
-
 Here is the plan [Steps](./todo.md)
 
 ## Follow these steps in tutorial 

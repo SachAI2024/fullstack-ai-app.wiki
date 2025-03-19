@@ -21,7 +21,7 @@ Here is the plan [Steps](./todo.md)
 
 ## Follow these steps in tutorial 
 [Step1](https://github.com/SachAI2024/fullstack-ai-app/blob/main/tutorial/01-project-overview.md)
-Step 1 is all about project overview this will enable you to understand how the structure of this application is built.
+This is all about project overview this will enable you to understand how the structure of this application is built.
 
 [Step2](https://github.com/SachAI2024/fullstack-ai-app/blob/main/tutorial/02-frontend-setup.md)
 This will help you to understand what steps are involved in building the frontend
